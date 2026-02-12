@@ -142,6 +142,7 @@ body {
   border-radius: 8px;
   font-size: 16px;
   transition: border-color 0.3s;
+  font-family: inherit;
 }
 
 .form-group input:focus,
@@ -208,6 +209,11 @@ body {
   text-decoration: none;
   display: inline-block;
   text-align: center;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
 }
 
 .btn-primary {
@@ -541,13 +547,17 @@ body {
 /* Responsive */
 @media (max-width: 768px) {
   .container {
-    padding: 10px;
+    padding: 15px;
+    min-height: 100vh;
   }
 
   .login-container,
   .signup-container,
   .welcome-screen {
     padding: 30px 20px;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
   }
 
   .logo {
@@ -557,14 +567,31 @@ body {
 
   .modal-content {
     max-width: 95%;
+    width: 90%;
   }
 
   .modal-actions {
     flex-direction: column;
+    gap: 10px;
   }
 
   .modal-actions .btn {
     width: 100%;
+    min-height: 44px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr !important;
+    gap: 15px;
+  }
+
+  .button-group {
+    gap: 12px;
+  }
+
+  .btn {
+    min-height: 44px;
+    font-size: 15px;
   }
 }
 
@@ -695,36 +722,53 @@ body {
 
 @media (max-width: 480px) {
   .container {
-    padding: 10px;
+    padding: 12px;
+    min-height: 100vh;
   }
 
   .welcome-screen,
   .login-container,
   .signup-container {
-    padding: 20px;
-    border-radius: 10px;
+    padding: 24px 18px;
+    border-radius: 12px;
+    width: 100%;
+  }
+
+  .logo-container {
+    margin-bottom: 20px;
+  }
+
+  .logo {
+    max-width: 100px;
+    max-height: 100px;
   }
 
   h1 {
-    font-size: 20px;
+    font-size: 22px;
+    margin-bottom: 12px;
   }
 
   h2 {
-    font-size: 18px;
+    font-size: 20px;
+    margin-bottom: 10px;
   }
 
   .role-select-text {
-    font-size: 14px;
+    font-size: 15px;
+    margin-bottom: 20px;
   }
 
   .button-group {
-    gap: 8px;
+    gap: 10px;
+    width: 100%;
   }
 
   .btn {
-    padding: 11px 16px;
-    font-size: 13px;
+    padding: 13px 18px;
+    font-size: 14px;
     width: 100%;
+    min-height: 48px;
+    border-radius: 8px;
   }
 
   .btn-group {
@@ -736,12 +780,19 @@ body {
     width: 100%;
   }
 
+  .form-row {
+    grid-template-columns: 1fr !important;
+    gap: 15px;
+  }
+
   .form-group {
-    margin-bottom: 12px;
+    margin-bottom: 16px;
   }
 
   label {
-    font-size: 13px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 6px;
   }
 
   input,
