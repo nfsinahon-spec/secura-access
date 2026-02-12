@@ -584,20 +584,209 @@
 @media (max-width: 768px) {
   .dashboard-container {
     flex-direction: column;
+    min-height: auto;
   }
 
   .sidebar {
     width: 100%;
     flex-direction: row;
-    padding: 15px;
+    padding: 12px 15px;
+    order: -1;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .sidebar .sidebar-title {
+    font-size: 18px;
+    margin-bottom: 0;
+    flex-basis: 100%;
+  }
+
+  .sidebar .logo-container {
+    margin-bottom: 0;
+    flex-basis: auto;
+  }
+
+  .sidebar .logo {
+    max-width: 40px;
+    max-height: 40px;
+  }
+
+  .nav-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    flex-basis: 100%;
+  }
+
+  .nav-menu li {
+    margin-bottom: 0;
+    flex: 1;
+    min-width: 100px;
+  }
+
+  .nav-link {
+    padding: 10px 12px;
+    font-size: 13px;
+    text-align: center;
+    border-radius: 6px;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .logout-btn {
+    margin-top: 0;
+    flex-basis: 100%;
+    min-height: 44px;
   }
 
   .content {
     padding: 20px;
+    flex: 1;
   }
 
   #dashboardTitle {
     font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 22px;
+  }
+
+  .rfid-records-table {
+    font-size: 13px;
+  }
+
+  .rfid-records-table th,
+  .rfid-records-table td {
+    padding: 10px 8px;
+  }
+
+  .apartment-btn {
+    padding: 8px 12px;
+    font-size: 12px;
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: column;
+    padding: 15px;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .sidebar .sidebar-title {
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .sidebar .logo-container {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .sidebar .logo {
+    max-width: 50px;
+    max-height: 50px;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    flex-basis: 100%;
+  }
+
+  .nav-menu li {
+    margin-bottom: 8px;
+    flex: none;
+  }
+
+  .nav-link {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 14px;
+    min-height: 44px;
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .logout-btn {
+    width: 100%;
+    min-height: 44px;
+    font-size: 14px;
+    padding: 12px 15px;
+  }
+
+  .content {
+    padding: 16px;
+  }
+
+  #dashboardTitle {
+    font-size: 20px;
+    margin-bottom: 18px;
+  }
+
+  .dashboard-header {
+    margin-bottom: 20px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 18px;
+  }
+
+  .apartment-selection {
+    margin-bottom: 20px;
+  }
+
+  .apartment-selection p {
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+
+  .apartment-buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .apartment-btn {
+    padding: 10px 14px;
+    font-size: 12px;
+    min-height: 40px;
+    flex: 1;
+    min-width: 80px;
+  }
+
+  .rfid-records-table {
+    font-size: 12px;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .rfid-records-table th,
+  .rfid-records-table td {
+    padding: 8px 6px;
+    word-break: break-word;
+  }
+
+  .rfid-records-table thead {
+    background: var(--sky-blue);
+    color: white;
+  }
+
+  .rfid-records-table tbody tr:nth-child(even) {
+    background: var(--light-gray);
   }
 }
 
