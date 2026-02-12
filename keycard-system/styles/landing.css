@@ -416,6 +416,10 @@
 
 /* Mobile Responsiveness */
 @media (max-width: 768px) {
+  .nav-container {
+    padding: 12px 20px;
+  }
+
   .nav-menu {
     position: absolute;
     top: 70px;
@@ -423,8 +427,8 @@
     width: 100%;
     background: var(--sky-blue-dark);
     flex-direction: column;
-    padding: 20px;
-    gap: 15px;
+    padding: 15px 20px;
+    gap: 12px;
     max-height: 0;
     overflow: hidden;
     transition: max-height 0.3s ease;
@@ -432,6 +436,11 @@
 
   .nav-menu.active {
     max-height: 300px;
+  }
+
+  .nav-link {
+    padding: 12px 0;
+    font-size: 16px;
   }
 
   .hamburger {
@@ -445,11 +454,23 @@
   }
 
   .hero-content h1 {
-    font-size: 32px;
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  .hero-subtitle {
+    font-size: 16px;
+    margin-bottom: 25px;
   }
 
   .hero-icon {
     font-size: 80px;
+  }
+
+  .btn-hero {
+    padding: 14px 30px;
+    font-size: 16px;
+    min-height: 48px;
   }
 
   .features {
@@ -459,18 +480,44 @@
 
   .features h2 {
     font-size: 28px;
+    margin-bottom: 30px;
   }
 
   .features-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .feature-card {
+    padding: 25px 20px;
+  }
+
+  .feature-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+  }
+
+  .feature-card h3 {
+    font-size: 18px;
+  }
+
+  .feature-card p {
+    font-size: 14px;
   }
 
   .about {
     padding: 40px 20px;
+    margin: 40px 0;
   }
 
   .about-content h2 {
     font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  .about-content p {
+    font-size: 15px;
+    line-height: 1.6;
   }
 
   .app-section {
@@ -479,10 +526,12 @@
 
   .app-section h2 {
     font-size: 28px;
+    margin-bottom: 25px;
   }
 
   .app-container {
     padding: 25px;
+    border-radius: 12px;
   }
 
   .contact {
@@ -491,19 +540,48 @@
 
   .contact h2 {
     font-size: 28px;
+    margin-bottom: 20px;
   }
 
   .contact-info {
     grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .contact-item {
+    padding: 20px;
+  }
+
+  .contact-icon {
+    font-size: 30px;
+  }
+
+  .contact-item p {
+    font-size: 14px;
   }
 
   .form-row {
     grid-template-columns: 1fr;
+    gap: 15px;
   }
 
   .footer-content {
     grid-template-columns: 1fr;
     gap: 25px;
+    padding: 0 20px;
+  }
+
+  .footer-section h4 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .footer-section ul li {
+    margin-bottom: 10px;
+  }
+
+  .footer-section a {
+    font-size: 14px;
   }
 }
 
@@ -513,53 +591,182 @@
   }
 
   .nav-logo {
-    font-size: 20px;
+    font-size: 18px;
   }
 
   .logo-icon {
-    font-size: 24px;
+    height: 32px;
+  }
+
+  .logo-text {
+    font-size: 16px;
+  }
+
+  .nav-link {
+    font-size: 15px;
+    padding: 10px 0;
+  }
+
+  .nav-menu {
+    padding: 12px 15px !important;
+  }
+
+  .hero {
+    padding: 30px 16px;
+    gap: 20px;
   }
 
   .hero-content h1 {
     font-size: 24px;
+    line-height: 1.3;
   }
 
   .hero-subtitle {
-    font-size: 16px;
+    font-size: 15px;
+    margin-bottom: 20px;
   }
 
   .hero-icon {
     font-size: 60px;
   }
 
-  .features h2,
-  .about-content h2,
-  .app-section h2,
-  .contact h2 {
+  .btn-hero {
+    padding: 12px 24px;
+    font-size: 15px;
+    min-height: 44px;
+  }
+
+  .features {
+    margin: 50px 16px;
+    padding: 30px 16px;
+  }
+
+  .features h2 {
     font-size: 24px;
+    margin-bottom: 25px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .feature-card {
+    padding: 20px 16px;
+    border-radius: 10px;
   }
 
   .feature-icon {
-    font-size: 40px;
+    font-size: 36px;
   }
 
-  .app-logo {
-    font-size: 48px;
+  .feature-card h3 {
+    font-size: 17px;
+  }
+
+  .feature-card p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .about {
+    padding: 30px 16px;
+    margin: 30px 0;
+  }
+
+  .about-content h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .about-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+  }
+
+  .app-section {
+    padding: 30px 16px;
+  }
+
+  .app-section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
   }
 
   .app-container {
     padding: 20px;
-    box-shadow: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   }
 
-  .btn {
-    padding: 12px 20px;
-    font-size: 14px;
+  .welcome-screen h2,
+  .login-container h2,
+  .signup-container h2 {
+    font-size: 22px;
   }
 
-  .login-container,
-  .signup-container {
-    box-shadow: none;
-    border-radius: 0;
+  .app-logo-img {
+    width: 70px !important;
+    height: 70px !important;
+  }
+
+  .contact {
+    padding: 30px 16px;
+  }
+
+  .contact h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .contact-info {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .contact-item {
+    padding: 16px;
+    border-radius: 8px;
+  }
+
+  .contact-icon {
+    font-size: 28px;
+  }
+
+  .contact-item p {
+    font-size: 13px;
+  }
+
+  .footer {
+    padding: 30px 0;
+  }
+
+  .footer-content {
+    padding: 0 16px;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .footer-section {
+    text-align: center;
+  }
+
+  .footer-section h4 {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+
+  .footer-section ul li {
+    margin-bottom: 8px;
+  }
+
+  .footer-section a {
+    font-size: 13px;
+  }
+
+  .footer-bottom {
+    font-size: 12px;
+    padding: 0 16px;
   }
 }
